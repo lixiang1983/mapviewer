@@ -1,0 +1,112 @@
+{
+  "name": "Process Memory",
+  "address": 0,
+  "size": 0,
+  "type": "root",
+  "children": [
+    {
+      "name": "Code Segment",
+      "address": 4096,
+      "size": 2097152,
+      "type": "code",
+      "metadata": {"page_count": 512}
+    },
+    {
+      "name": "Read-only Data",
+      "address": 2101248,
+      "size": 1048576,
+      "type": "rodata",
+      "metadata": {"page_count": 256}
+    },
+    {
+      "name": "Data Segment",
+      "address": 3149824,
+      "size": 524288,
+      "type": "data",
+      "metadata": {"page_count": 128},
+      "children": [
+        {
+          "name": "Global Variables",
+          "address": 3149824,
+          "size": 262144,
+          "type": "data",
+          "metadata": {"initialized": true}
+        },
+        {
+          "name": "Static Objects",
+          "address": 3411968,
+          "size": 262144,
+          "type": "data",
+          "metadata": {"initialized": true}
+        }
+      ]
+    },
+    {
+      "name": "BSS Segment",
+      "address": 3674112,
+      "size": 2097152,
+      "type": "bss",
+      "metadata": {"page_count": 512}
+    },
+    {
+      "name": "Heap",
+      "address": 5771264,
+      "size": 10485760,
+      "type": "heap",
+      "metadata": {"page_count": 2560, "fragmentation": "12%"},
+      "children": [
+        {
+          "name": "malloc Pool 1",
+          "address": 5771264,
+          "size": 5242880,
+          "type": "heap",
+          "metadata": {"used": 4718592, "free": 524288}
+        },
+        {
+          "name": "malloc Pool 2",
+          "address": 11014144,
+          "size": 5242880,
+          "type": "heap",
+          "metadata": {"used": 3145728, "free": 2097152}
+        }
+      ]
+    },
+    {
+      "name": "Stack",
+      "address": 140737353666560,
+      "size": 8388608,
+      "type": "stack",
+      "metadata": {"page_count": 2048, "used": "45%"},
+      "children": [
+        {
+          "name": "Main Thread Stack",
+          "address": 140737353666560,
+          "size": 8388608,
+          "type": "stack",
+          "metadata": {"thread_id": 1}
+        }
+      ]
+    },
+    {
+      "name": "Memory Mapped Files",
+      "address": 140737361954816,
+      "size": 4194304,
+      "type": "data",
+      "metadata": {"page_count": 1024},
+      "children": [
+        {
+          "name": "libc.so",
+          "address": 140737361954816,
+          "size": 2097152,
+          "type": "code"
+        },
+        {
+          "name": "libm.so",
+          "address": 140737364051968,
+          "size": 2097152,
+          "type": "code"
+        }
+      ]
+    }
+  ]
+}
